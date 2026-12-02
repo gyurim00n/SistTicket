@@ -10,8 +10,8 @@
 
 **SISTTICKET**은 공연 탐색부터 회차별 좌석 선택, 좌석 선점, 주문·결제 상태 관리까지 이어지는 공연 예매 웹 애플리케이션입니다. 회원용 화면과 관리자 화면을 분리하고, 좌석 선점 만료와 주문 상태 전이를 서버에서 처리하도록 구성했습니다.
 
-- **Backend:** [hohun21/SistTicket](https://github.com/hohun21/SistTicket)
-- **Frontend:** [hohun21/sistticket-frontend](https://github.com/hohun21/sistticket-frontend)
+- **Backend:** [gyurim00n/SistTicket](https://github.com/gyurim00n/SistTicket)
+- **Frontend:** [gyurim00n/sistticket-frontend](https://github.com/gyurim00n/sistticket-frontend)
 
 > 결제는 코드상 모의 성공·실패 시나리오를 처리하며, 외부 PG사의 실결제 연동은 확인되지 않았습니다. 매출 관리 메뉴 등 아직 구현되지 않은 화면은 별도로 표시했습니다.
 
@@ -276,7 +276,7 @@ npm run build
 
 ## 시연 화면
 
-아래 영역에는 **실제 실행 화면 캡처**를 추가하면 좋습니다. 캡처를 **docs/screenshots/**에 저장한 뒤 이미지 경로를 활성화하세요.
+아래 영역에는 **실제 실행 화면 캡처**입니다. (준비중) (캡처를 **docs/screenshots/**에 저장한 뒤 이미지 경로를 활성화 필요.)
 
 <!--
 ![메인 페이지](docs/screenshots/main-page.png)
@@ -298,4 +298,4 @@ npm run build
 
 ---
 
-**Frontend repository:** [hohun21/sistticket-frontend](https://github.com/hohun21/sistticket-frontend)
+**Frontend repository:** [gyurim00n/sistticket-frontend](https://github.com/gyurim00n/sistticket-frontend)
